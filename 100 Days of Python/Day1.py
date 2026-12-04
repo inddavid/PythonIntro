@@ -32,6 +32,6 @@ print(length)
 
 #TASK#1
 print("Greetings!")
-city = input("What city did you grow up in?")
-dog = input("What is the name of your pet?")
+city = input("What city did you grow up in?\n")
+dog = input("What is the name of your pet?\n")
 print("Your band name could be " + city + " " + dog)
