@@ -1,4 +1,8 @@
 import random
+import my_module
+
+print(my_module.my_favorite_number)
+
 
 #This will produce a random whole number between 1 and 100 (inclusive).
 random_num = random.randint(1, 100)
