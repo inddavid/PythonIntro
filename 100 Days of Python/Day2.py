@@ -43,7 +43,7 @@ print(round(bmi, 2)) #rounds to 2 decimal places
 print(round(bmi, 5)) #rounds to 5 decimal places
 
 
-#f-strings
+#f-strings = An f-string is a way to put variables straight into a string. Put an f before the opening quote, then wrap any variable in {}.
 score = 0
 height = 1.75
 isWinning = True
