@@ -8,7 +8,7 @@ print("Android Phone is a good smartphone.\niPhone is NOT a good smartphone.\n")
 
 
 
-#input
+#input - question.
 print("Hi " + input("What's your name?") + "!\n")
 
 
