@@ -24,3 +24,24 @@ range(1, 11)
 for number in range(1, 11, 2): #notice it doesn't pick the last number (11) and skips by 2. 
     print(number)
 
+
+total = 0
+for number in range(1, 101):
+    total += number
+print(total)
+
+
+
+
+for number in range(1, 101):
+    if number % 3 == 0 and number % 5 == 0:
+        print("FizzBuzz")
+        
+    elif number % 3 == 0:
+        print("Fizz")
+        
+    elif number % 5 == 0:
+        print("Buzz")
+        
+    else:
+        print(number)
