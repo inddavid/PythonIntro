@@ -34,6 +34,7 @@ print(6 / 2)
 print(6 // 2) #removes decimal points
 print(6 % 2) #modulus operator - returns remainder
 print(2 ** 3) #2^3 = 8
+print(1 )
 
 
 bmi = 84 / 1.65**2

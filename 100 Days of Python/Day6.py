@@ -1,7 +1,9 @@
-def main():
+#Functions, Code Blocks and While Loops
+
+def my_function():
     name = "World"
     print(f"Hello, {name}!")
-    print("Welcome to CCNA AUTOMATION Class")
+    print("MERRY CHRISTMAS!!\n")
 
     a = 5
     b = 7
@@ -9,8 +11,7 @@ def main():
     print(f"The sum of {a} and {b} is {total}.")
 
 
-if __name__ == "__main__":
-    main()
-
+#call function
+my_function()
 
 
