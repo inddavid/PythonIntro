@@ -1,6 +1,6 @@
 #import from different file example
 from Day6 import my_function
-
+from my_module import my_favorite_number
 
 #hangman game
 
